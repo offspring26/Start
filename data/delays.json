@@ -1,30 +1,18 @@
 {
-  "generated_at": "2026-12-19T09:07:06.366908+00:00",
+  "generated_at": "2026-12-20T09:16:52.643905+00:00",
   "summary": {
-    "total_runs": 102,
-    "all_time_avg_minutes": 361.42,
-    "last_week_avg_minutes": 707.66,
-    "last_month_avg_minutes": 647.18,
+    "total_runs": 103,
+    "all_time_avg_minutes": 361.43,
+    "last_week_avg_minutes": 641.85,
+    "last_month_avg_minutes": 642.79,
     "yearly_averages": [
       {
         "year": 2026,
-        "avg_delay_minutes": 361.42,
-        "run_count": 102
+        "avg_delay_minutes": 361.43,
+        "run_count": 103
       }
     ],
     "last_week_runs": [
-      {
-        "id": 2299,
-        "scheduled_time": "2026-12-12T03:14:00+00:00",
-        "actual_time": "2026-12-12T18:03:23.396533+00:00",
-        "delay_seconds": 53363.396533,
-        "delay_minutes": 889.39,
-        "trigger_type": "schedule",
-        "github_run_id": "49007522011",
-        "github_run_number": 92,
-        "notes": "Triggered by schedule",
-        "created_at": "2026-12-12T18:03:23.396556+00:00"
-      },
       {
         "id": 2300,
         "scheduled_time": "2026-12-13T03:14:00+00:00",
@@ -108,19 +96,31 @@
         "github_run_number": 99,
         "notes": "Triggered by schedule",
         "created_at": "2026-12-19T09:07:06.341569+00:00"
+      },
+      {
+        "id": 2307,
+        "scheduled_time": "2026-12-20T03:14:00+00:00",
+        "actual_time": "2026-12-20T09:16:52.642611+00:00",
+        "delay_seconds": 21772.642611,
+        "delay_minutes": 362.88,
+        "trigger_type": "schedule",
+        "github_run_id": "50606480257",
+        "github_run_number": 100,
+        "notes": "Triggered by schedule",
+        "created_at": "2026-12-20T09:16:52.642624+00:00"
       }
     ],
     "latest_run": {
-      "id": 2306,
-      "scheduled_time": "2026-12-19T03:14:00+00:00",
-      "actual_time": "2026-12-19T09:07:06.341554+00:00",
-      "delay_seconds": 21186.341554,
-      "delay_minutes": 353.11,
+      "id": 2307,
+      "scheduled_time": "2026-12-20T03:14:00+00:00",
+      "actual_time": "2026-12-20T09:16:52.642611+00:00",
+      "delay_seconds": 21772.642611,
+      "delay_minutes": 362.88,
       "trigger_type": "schedule",
-      "github_run_id": "50468827010",
-      "github_run_number": 99,
+      "github_run_id": "50606480257",
+      "github_run_number": 100,
       "notes": "Triggered by schedule",
-      "created_at": "2026-12-19T09:07:06.341569+00:00"
+      "created_at": "2026-12-20T09:16:52.642624+00:00"
     }
   },
   "runs": [
@@ -1347,6 +1347,18 @@
       "github_run_number": 99,
       "notes": "Triggered by schedule",
       "created_at": "2026-12-19T09:07:06.341569+00:00"
+    },
+    {
+      "id": 2307,
+      "scheduled_time": "2026-12-20T03:14:00+00:00",
+      "actual_time": "2026-12-20T09:16:52.642611+00:00",
+      "delay_seconds": 21772.642611,
+      "delay_minutes": 362.88,
+      "trigger_type": "schedule",
+      "github_run_id": "50606480257",
+      "github_run_number": 100,
+      "notes": "Triggered by schedule",
+      "created_at": "2026-12-20T09:16:52.642624+00:00"
     }
   ]
 }
